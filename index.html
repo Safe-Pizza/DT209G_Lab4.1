@@ -8,40 +8,94 @@
     <link rel="icon" href="/images/favicons/favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="/images/favicons/apple-touch-icon.png" sizes="180x180">
     <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="stylesheet" href="/css/styles.css">
     <title>Startsida | Pluppa</title>
 </head>
 
 <body>
-    <header>
-        <h1>Pluppa</h1>
-        <nav id="main-menu">
-            <ul>
-                <li><a href="index.html">Startsida</a></li>
-                <li><a href="news.html">Nyheter</a></li>
-                <li><a href="about.html">Om oss</a></li>
-                <li><a href="contact.html">Kontakt</a></li>
-            </ul>
-        </nav>
-    </header>
-    <main>
-        <section id="top-section">
-            <h2>Välkommen till Pluppa!</h2>
-            <p>Din källa för de senaste nyheterna och uppdateringarna.</p>
-        </section>
-        <section id="middle-section">
+    <div class="wrapper">
+        <header class="site-header">
+            <div class="logo">
+                <img src="/images/logo/pluppa-logo.svg" alt="" width="200" height="100">
+                <h1 class="site-title hidden">Pluppa</h1>
+            </div>
+            <div class="top-navigation">
+                <nav id="main-menu">
+                    <ul>
+                        <li><a href="index.html" class="active-link">Startsida</a></li>
+                        <li><a href="news.html">Nyheter</a></li>
+                        <li><a href="about.html">Om oss</a></li>
+                        <li><a href="contact.html">Kontakt</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <div class="wrapper-content">
+            <main>
+                <div class="top-section">
+                    <section class="grid-span-2">
+                        <h2>Bygg din alldeles egna klicker</h2>
+                        <p>Pluppa gör 3D-printade fidget-klickers i tangentbordsformat. Du väljer antal tangenter,
+                            färger och vad som står på varje tangent. Vi printar och skickar.</p>
+                    </section>
 
-        </section>
-        <section id="bottom-section">
+                </div>
+                <div class="middle-section" id="middle-section">
+                    <div class="image-container">
+                        <img src="/images/products/klicker-6.png" alt="Bild på en klicker med fyra tangenter">
+                    </div>
+                    <section>
+                        <h3>Så funkar det</h3>
+                        <ol>
+                            <li><strong>Välj storlek.</strong> Från en liten klicker med fyra tangenter till en maxi med
+                                tolv.</li>
+                            <li><strong>Designa knapparna.</strong> Sätt bokstäver, siffror, tecken eller emojis på
+                                varje tangent och välj färg.</li>
+                            <li><strong>Vi printar och skickar. </strong> Din klicker 3D-printas i Sverige och är hos
+                                dig inom en vecka.</li>
+                        </ol>
+                    </section>
 
-        </section>
+                </div>
+                <div class="bottom-section" id="bottom-section">
+                    <section>
+                        <h3>Därför pluppa</h3>
+                        <ul>
+                            <li><strong>Helt din egen. </strong> Ingen klicker blir den andra lik. Skriv ditt namn, ditt
+                                favoritord eller bara en rad glada emojis.</li>
+                            <li><strong>Skön att klicka på</strong> Varje tangent har ett mjukt, tillfredsställande
+                                klick som lugnar händerna.</li>
+                            <li><strong>Snällare material. </strong> Vi printar i växtbaserad PLA och återvinner all
+                                spill.</li>
+                            <li><strong>Gjord för alla. </strong> Pluppa passar på skrivbordet, i skolan, på mötet och i
+                                fickan.</li>
+                        </ul>
+                    </section>
+                    <div class="image-container">
+                        <img src="/images/products/klicker-rad-1.png" alt="Bild på en klicker med en tangent">
+                    </div>
+                </div>
+            </main>
+        </div>
         <footer>
-            <p>&copy; 2026 Pluppa</p>
-            <nav id="footer-menu">
-                <ul>
-                    <li><a href="privacy.html">Integritetspolicy</a></li>
-                    <li><a href="terms.html">Användarvillkor</a></li>
-                </ul>
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="/images/logo/pluppa-logo-vit.svg" alt="" width="200" height="50">
+                    <p>&copy; 2026 Pluppa AB. Fiktivt företag för stressrelief.</p>
+                </div>
+                <div class="footer-navigation">
+                    <nav id="footer-menu">
+                        <ul>
+                            <li><a href="index.html">Startsida</a></li>
+                            <li><a href="news.html">Nyheter</a></li>
+                            <li><a href="about.html">Om oss</a></li>
+                            <li><a href="contact.html">Kontakt</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
         </footer>
+    </div>
 </body>
 
 </html>

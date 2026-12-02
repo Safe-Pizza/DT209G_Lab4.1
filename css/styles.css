@@ -99,6 +99,8 @@ main li {
 }
 
 article {
+    display: flex;
+    flex-direction: column;
     background-color: #FFFFFF;
     margin-bottom: 2em;
     padding: 2em;
@@ -111,6 +113,15 @@ article img {
     border-radius: 10px;
     border: 1px solid #e3e3e3;
     margin-bottom: 1em;
+}
+
+section.products img {
+    max-width: 75%;
+    height: auto;
+    border-radius: 10px;
+    border: 1px solid #e3e3e3;
+    margin-bottom: 1em;
+    align-self: center;
 }
 
 /*article types with different background colors*/
@@ -137,6 +148,13 @@ article img {
 article span {
     text-transform: uppercase;
     font-size: 0.9em;
+}
+
+article span.price {
+    font-size: 1.8em;
+    color: #22304A;
+    display: block;
+    margin-bottom: 0.5em;
 }
 
 /*FORM SETTINGS*/
@@ -219,6 +237,14 @@ footer {
 
 .div-section section h3 {
     grid-column: span 2;
+}
+
+.div-section section.products {
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.div-section section.products h3 {
+    grid-column: span 3;
 }
 
 .image-container img {

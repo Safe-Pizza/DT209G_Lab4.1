@@ -88,9 +88,9 @@ main {
     display: grid;
     grid-template-columns: 1fr;
     row-gap: 5em;
-    background-color: #FFFFFF;
     padding: 2em;
     border-radius: 10px;
+    background-color: #FFFFFF;
 }
 
 main li {
@@ -99,6 +99,7 @@ main li {
 }
 
 article {
+    background-color: #FFFFFF;
     margin-bottom: 2em;
     padding: 2em;
     border-radius: 10px;
@@ -114,15 +115,28 @@ article img {
 
 /*article types with different background colors*/
 .article-product {
-    background-color: #CDB4DB;
+    border: 10px solid #CDB4DB;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
 .article-news {
-    background-color: #FFE5A0;
+    border: 10px solid #FFE5A0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
 .article-sustainability {
-    background-color: #B8E0D2;
+    border: 10px solid #B8E0D2;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.article-personal {
+    border: 10px solid #C4D0FA;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+article span {
+    text-transform: uppercase;
+    font-size: 0.9em;
 }
 
 /* Footer styles */
@@ -143,15 +157,20 @@ footer {
 }
 
 /*GRID SETTINGS*/
-.top-section,
-.middle-section,
-.bottom-section {
-    display: grid;
+.top-section {
+    display: block;
     grid-template-columns: 1fr 1fr;
     gap: 1em;
 }
 
-.grid-span-2 {
+.div-section section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-column: span 2;
+    gap: 1em;
+}
+
+.div-section section h3 {
     grid-column: span 2;
 }
 

@@ -98,6 +98,33 @@ main li {
     font-size: 1.2em;
 }
 
+article {
+    margin-bottom: 2em;
+    padding: 2em;
+    border-radius: 10px;
+}
+
+article img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 1px solid #e3e3e3;
+    margin-bottom: 1em;
+}
+
+/*article types with different background colors*/
+.article-product {
+    background-color: #CDB4DB;
+}
+
+.article-news {
+    background-color: #FFE5A0;
+}
+
+.article-sustainability {
+    background-color: #B8E0D2;
+}
+
 /* Footer styles */
 footer {
     padding: 1em;
@@ -180,6 +207,10 @@ h3 {
     font-size: 3em;
 }
 
+article h3 {
+    font-size: 2em;
+}
+
 h4 {
     font-size: 2.5em;
 }
@@ -205,7 +236,7 @@ h4,
 h5,
 h6 {
     font-family: "Baloo 2", sans-serif;
-    font-weight: 400;
+    font-weight: 500;
     margin-top: 0.4em;
     margin-bottom: 0.5em;
 }

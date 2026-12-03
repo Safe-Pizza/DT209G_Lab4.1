@@ -2,7 +2,7 @@
 Detta är en laborationsuppgift i _Webbutveckingsprogrammet_ på Mittuniveristetet.
 
 ## Redovsning
-[Webbplats]()
+[Webbplats](https://safe-pizza.github.io/DT209G_Lab4.1/)
 
 ## Uppgift
 Målet med uppgiften är att skapa en enklare statisk webbplats med endast HTML och CSS (samt eventuellt JavaScript).

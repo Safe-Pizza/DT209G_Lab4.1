@@ -407,6 +407,17 @@ h6 {
         margin: 6px 0;
     }
 
+    #footer-menu ul {
+        display: flex;
+        flex-direction: column;
+        align-self: center;
+        margin-right: 2em;
+    }
+
+    #footer-menu a {
+        font-size: 1.4rem;
+    }
+
     /*GRID SETTINGS MOBILE*/
     .div-section section {
         grid-template-columns: 1fr;

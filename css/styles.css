@@ -213,6 +213,14 @@ button {
     cursor: pointer;
 }
 
+button:hover {
+    background-color: #22304ae0;
+}
+
+button:active {
+    background-color: #22304A;
+}
+
 /* Footer styles */
 footer {
     padding: 1em;

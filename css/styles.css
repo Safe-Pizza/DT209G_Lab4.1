@@ -171,7 +171,9 @@ main label {
     margin-bottom: 0.2em;
 }
 
-input[type="text"], input[type="email"], input[type="tel"] {
+input[type="text"],
+input[type="email"],
+input[type="tel"] {
     font-size: 2rem;
     padding: 10px;
     width: 100%;
@@ -272,6 +274,10 @@ footer {
     visibility: hidden;
 }
 
+.display-none {
+    display: none;
+}
+
 /* FONT CLASSES */
 /* Baloo 2 font class */
 .baloo-2-regular {
@@ -346,4 +352,75 @@ h6 {
     font-weight: 500;
     margin-top: 0.4em;
     margin-bottom: 0.5em;
+}
+
+@media screen and (max-width: 900px) {
+
+    /*GRID SETTINGS TABLET*/
+    .div-section section.products {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .div-section section.products h3 {
+        grid-column: span 2;
+    }
+}
+
+@media screen and (max-width: 700px) {
+    .wrapper-content {
+        padding: 0;
+    }
+
+    /*NAVIGATION SETTINGS MOBILE*/
+    header {
+        flex-wrap: wrap;
+    }
+
+    #hamburger-menu {
+        display: inline-block;
+        cursor: pointer;
+        margin-right: 3em;
+    }
+
+    .top-navigation {
+        display: none;
+        width: 100%;
+    }
+
+    #main-menu {
+        display: block;
+        width: 100%;
+        order: 3;
+    }
+
+    #main-menu ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .bar {
+        width: 35px;
+        height: 5px;
+        border-radius: 5px;
+        background-color: black;
+        margin: 6px 0;
+    }
+
+    /*GRID SETTINGS MOBILE*/
+    .div-section section {
+        grid-template-columns: 1fr;
+    }
+
+    .div-section section h3 {
+        grid-column: span 1;
+    }
+
+    .div-section section.products {
+        grid-template-columns: 1fr;
+    }
+
+    .div-section section.products h3 {
+        grid-column: span 1;
+    }
 }
